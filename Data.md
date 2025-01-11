@@ -8,13 +8,13 @@ Pour l'instant, la création de cette base de données se fait à la main dans Q
 
 ## Paquets python pour la manipulation de données
 
-Heureusement, il existe plusieurs paquets permettant notamment de lire des données géométriques, notamment ![shapely](https://shapely.readthedocs.io/en/2.0.6/index.html). Son utilisation est d'autant plus avantageuse pour nous car elle contient des classes, qui, à partir de données géométriques, ex : `MULTIPOLYGON`, renvoie une classe contenant des attributs comme l'aire, le centroïde, etc...
+Heureusement, il existe plusieurs paquets permettant notamment de lire des données géométriques, notamment [shapely](https://shapely.readthedocs.io/en/2.0.6/index.html). Son utilisation est d'autant plus avantageuse pour nous car elle contient des classes, qui, à partir de données géométriques, ex : `MULTIPOLYGON`, renvoie une classe contenant des attributs comme l'aire, le centroïde, etc...
 
 Ce paquet permet également de savoir si un polygone est contenu dans un autre, de déterminer le plus petit encadrant d'un polygone...
 
 Shapely fonctionne dans des plans de coordonnées cartésiennes et le cadastre utilisant le système de coordonnées Lambert 93, il est utile de convertir les coordonnées Lambert 93 en coordonnées WGS84 (latitude, longitude) pour pouvoir afficher des résultats sur une carte.
 
-Le paquet ![pyproj](https://pyproj4.github.io/pyproj/stable/) permet de convertir des coordonnées d'un système à l'autre mais nous utiliserons plutôt le paquet ![lambert](https://pypi.org/project/lambert/) pour l'instant qui est plus simple d'utilisation.
+Le paquet [pyproj](https://pyproj4.github.io/pyproj/stable/) permet de convertir des coordonnées d'un système à l'autre mais nous utiliserons plutôt le paquet [lambert](https://pypi.org/project/lambert/) pour l'instant qui est plus simple d'utilisation.
 
 ## Exemple d'utilisation
 
